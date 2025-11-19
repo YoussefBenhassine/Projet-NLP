@@ -1,0 +1,218 @@
+{
+  "diseases": [
+    {
+      "name": "rage",
+      "synonyms": ["rabies", "rabia", "hydrophobia", "lyssa"],
+      "languages": {
+        "fr": ["rage", "hydrophobie"],
+        "en": ["rabies", "hydrophobia", "lyssa"],
+        "es": ["rabia"],
+        "ar": ["داء الكلب", "السعار"]
+      },
+      "category": "zoonose"
+    },
+    {
+      "name": "grippe aviaire",
+      "synonyms": ["avian flu", "avian influenza", "bird flu", "h5n1", "h7n9", "h5n8"],
+      "languages": {
+        "fr": ["grippe aviaire", "influenza aviaire", "peste aviaire"],
+        "en": ["avian flu", "avian influenza", "bird flu", "h5n1", "h7n9", "h5n8"],
+        "es": ["gripe aviar", "influenza aviar"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "peste porcine africaine",
+      "synonyms": ["african swine fever", "asf", "peste porcine"],
+      "languages": {
+        "fr": ["peste porcine africaine", "ppa", "peste porcine"],
+        "en": ["african swine fever", "asf", "swine fever"],
+        "es": ["peste porcina africana", "ppa"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "fièvre aphteuse",
+      "synonyms": ["foot and mouth disease", "fmd", "aftosa"],
+      "languages": {
+        "fr": ["fièvre aphteuse", "fmd"],
+        "en": ["foot and mouth disease", "fmd", "hoof and mouth disease"],
+        "es": ["fiebre aftosa", "glosopeda"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "brucellose",
+      "synonyms": ["brucellosis", "fièvre de malte", "fièvre ondulante"],
+      "languages": {
+        "fr": ["brucellose", "fièvre de malte", "fièvre ondulante"],
+        "en": ["brucellosis", "malta fever", "undulant fever"],
+        "es": ["brucelosis", "fiebre de malta"]
+      },
+      "category": "bactérienne"
+    },
+    {
+      "name": "tuberculose bovine",
+      "synonyms": ["bovine tuberculosis", "tb", "tuberculose"],
+      "languages": {
+        "fr": ["tuberculose bovine", "tb"],
+        "en": ["bovine tuberculosis", "tb", "bovine tb"],
+        "es": ["tuberculosis bovina"]
+      },
+      "category": "bactérienne"
+    },
+    {
+      "name": "maladie de la vache folle",
+      "synonyms": ["mad cow disease", "bse", "encéphalopathie spongiforme bovine", "esb"],
+      "languages": {
+        "fr": ["maladie de la vache folle", "bse", "encéphalopathie spongiforme bovine", "esb"],
+        "en": ["mad cow disease", "bse", "bovine spongiform encephalopathy"],
+        "es": ["enfermedad de las vacas locas", "eeb"]
+      },
+      "category": "prion"
+    },
+    {
+      "name": "fièvre catarrhale",
+      "synonyms": ["bluetongue", "langue bleue", "btv"],
+      "languages": {
+        "fr": ["fièvre catarrhale", "langue bleue", "fièvre catarrhale ovine", "fco"],
+        "en": ["bluetongue", "btv", "bluetongue disease"],
+        "es": ["lengua azul"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "maladie de newcastle",
+      "synonyms": ["newcastle disease", "nd", "pseudo-peste aviaire"],
+      "languages": {
+        "fr": ["maladie de newcastle", "pseudo-peste aviaire"],
+        "en": ["newcastle disease", "nd", "newcastle"],
+        "es": ["enfermedad de newcastle"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "grippe porcine",
+      "synonyms": ["swine flu", "swine influenza", "h1n1", "grippe porcine"],
+      "languages": {
+        "fr": ["grippe porcine", "influenza porcine"],
+        "en": ["swine flu", "swine influenza", "h1n1"],
+        "es": ["gripe porcina"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "anthrax",
+      "synonyms": ["charbon", "charbon bactéridien", "bacillus anthracis"],
+      "languages": {
+        "fr": ["charbon", "charbon bactéridien", "anthrax"],
+        "en": ["anthrax", "bacillus anthracis"],
+        "es": ["ántrax", "carbunco"],
+        "ar": ["الجمرة الخبيثة"]
+      },
+      "category": "bactérienne"
+    },
+    {
+      "name": "salmonellose",
+      "synonyms": ["salmonellosis", "salmonella"],
+      "languages": {
+        "fr": ["salmonellose"],
+        "en": ["salmonellosis", "salmonella"],
+        "es": ["salmonelosis"]
+      },
+      "category": "bactérienne"
+    },
+    {
+      "name": "campylobactériose",
+      "synonyms": ["campylobacteriosis", "campylobacter"],
+      "languages": {
+        "fr": ["campylobactériose"],
+        "en": ["campylobacteriosis", "campylobacter"],
+        "es": ["campilobacteriosis"]
+      },
+      "category": "bactérienne"
+    },
+    {
+      "name": "listeriose",
+      "synonyms": ["listeriosis", "listeria"],
+      "languages": {
+        "fr": ["listeriose"],
+        "en": ["listeriosis", "listeria"],
+        "es": ["listeriosis"]
+      },
+      "category": "bactérienne"
+    },
+    {
+      "name": "leishmaniose",
+      "synonyms": ["leishmaniasis", "kala-azar"],
+      "languages": {
+        "fr": ["leishmaniose"],
+        "en": ["leishmaniasis", "kala-azar"],
+        "es": ["leishmaniasis"]
+      },
+      "category": "parasitaire"
+    },
+    {
+      "name": "trypanosomiase",
+      "synonyms": ["trypanosomiasis", "maladie du sommeil", "nagana"],
+      "languages": {
+        "fr": ["trypanosomiase", "maladie du sommeil", "nagana"],
+        "en": ["trypanosomiasis", "sleeping sickness", "nagana"],
+        "es": ["tripanosomiasis", "enfermedad del sueño"]
+      },
+      "category": "parasitaire"
+    },
+    {
+      "name": "maladie hémorragique épizootique",
+      "synonyms": ["mhe", "epizootic hemorrhagic disease", "ehd"],
+      "languages": {
+        "fr": ["maladie hémorragique épizootique", "mhe"],
+        "en": ["epizootic hemorrhagic disease", "ehd", "mhe"],
+        "es": ["enfermedad hemorrágica epizoótica"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "maladie de la langue bleue",
+      "synonyms": ["bluetongue", "btv", "langue bleue"],
+      "languages": {
+        "fr": ["langue bleue", "maladie de la langue bleue"],
+        "en": ["bluetongue", "btv"],
+        "es": ["lengua azul"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "maladie de la peau grumeleuse",
+      "synonyms": ["lumpy skin disease", "lsd", "dermatose nodulaire"],
+      "languages": {
+        "fr": ["maladie de la peau grumeleuse", "dermatose nodulaire", "lsd"],
+        "en": ["lumpy skin disease", "lsd"],
+        "es": ["dermatosis nodular", "enfermedad de la piel grumosa"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "fièvre de la vallée du rift",
+      "synonyms": ["rift valley fever", "rvf", "fièvre de la vallée du rift"],
+      "languages": {
+        "fr": ["fièvre de la vallée du rift", "fvr"],
+        "en": ["rift valley fever", "rvf"],
+        "es": ["fiebre del valle del rift"]
+      },
+      "category": "virale"
+    },
+    {
+      "name": "zoonose",
+      "synonyms": ["zoonosis", "zoonoses", "maladie zoonotique"],
+      "languages": {
+        "fr": ["zoonose", "zoonoses", "maladie zoonotique"],
+        "en": ["zoonosis", "zoonoses", "zoonotic disease"],
+        "es": ["zoonosis"]
+      },
+      "category": "général"
+    }
+  ]
+}
+
+
